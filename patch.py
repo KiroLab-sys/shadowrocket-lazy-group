@@ -2,7 +2,9 @@
 """Daily patch for Shadowrocket lazy_group.conf.
 
 Fetch upstream johnshall/Shadowrocket-ADBlock-Rules-Forever lazy_group.conf
-(daily rebuild ~08:00 Beijing, based on blackmatrix7/ios_rule_script rules),
+(daily rebuild ~08:00 Beijing; rule source was blackmatrix7/ios_rule_script
+until 2026-12-01, switched to SynlenceLab/SynlenceRule on 2026-12-02 —
+ke agreed 2026-12-02 to update the Facebook rule URL to the new source),
 apply ke's confirmed customisations, write lazy-copy.conf.
 
 Confirmed customisations (ke, 2026-11-30):
@@ -87,8 +89,8 @@ REPLACEMENTS = [
      "Facebook，wp = select,VOLINK,use=true,policy-select-name=XHTTP", "Proxy Group Facebook"),
     (r"^PayPal = .*$",
      "PayPal = select,VOLINK,use=true,policy-select-name=XHTTP", "Proxy Group PayPal"),
-    (r"^RULE-SET,https://raw\.githubusercontent\.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Facebook/Facebook\.list,FACEBOOK$",
-     "RULE-SET,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Facebook/Facebook.list,FACEBOOK，WP", "Rule Facebook"),
+    (r"^RULE-SET,https://raw\.githubusercontent\.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Facebook/Facebook\.list,FACEBOOK$",
+     "RULE-SET,https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Facebook/Facebook.list,FACEBOOK，WP", "Rule Facebook"),
 ]
 
 
